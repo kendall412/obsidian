@@ -13,12 +13,32 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "race conditions.md",
+                "file": "Bible/Solomon's Reign.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "race conditions"
+              "title": "Solomon's Reign"
+            }
+          }
+        ]
+      },
+      {
+        "id": "76b4ded3455089d6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "261dbf12d35c34a3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bible/Ecclesiastes/General.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "General"
             }
           }
         ]
@@ -41,9 +61,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -201,10 +219,15 @@
   },
   "active": "45c720fb8a1de14d",
   "lastOpenFiles": [
+    "Bible/images/divided kingdom.png",
+    "Bible/Solomon's Reign.md",
+    "Bible/images",
+    "Bible/Ecclesiastes/Ecc. 1.md",
+    "Bible/Ecclesiastes/General.md",
+    "race conditions.md",
     "hardware/MMIO (Memory-Mapped IO).md",
     "software/Heisenbug.md",
     "software",
-    "race conditions.md",
     "hardware/hardware state machine.md",
     "python/design patterns/Factory Design Pattern (Simple Factory).md",
     "python/pictures/how factory works.png",
@@ -225,7 +248,6 @@
     "NVMe/FDP/RU buffer (Reclaim Unit Handle buffer).md",
     "NVMe/FDP/images/host provided data buffer.png",
     "NVMe/FDP/images/host to ctrl ruh update.png",
-    "NVMe/FDP/images/partially written RU.png",
     "NVMe/FDP/images",
     "NVMe/superblocks.md",
     "NVMe/FDP/RU vs RUH vs RG.md",
@@ -238,15 +260,10 @@
     "NVMe/FDP/troubleshooting/2 nvme drive with FDP support but nvme fdp commands do not work in one of them. What could be the cause.md",
     "NVMe/FDP/troubleshooting/Troubleshooting FDP Statistics, Events, and Usage Commands.md",
     "NVMe/VALIDATION/Test Deployment Framework.md",
-    "NVMe/FDP/troubleshooting",
     "NVMe/FDP/validation/Exhaustive NVMe Flexible Data Placement (FDP) Validation Plan.md",
     "NVMe/FDP/validation/Creating an NVMe Namespace with a Specific Placement Handle (PHNDL).md",
     "C/scanf.md",
     "C/const.md",
-    "PCIe/pcie configuration space.md",
-    "SSD/VSB (Virtual Super Block).md",
-    "C/atoi().md",
-    "C/strcpy().md",
     "Untitled.canvas"
   ]
 }
