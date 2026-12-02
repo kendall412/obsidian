@@ -49,11 +49,6 @@ Human desires are never fully satisfied. The eye is never satisfied with seeing,
 The Preacher applies his wisdom to understanding everything done under heaven. However, he discovers that human wisdom cannot correct every problem or resolve every difficulty in life. Increasing knowledge also increases sorrow because it brings greater awareness of life's troubles and imperfections.
 
 
-
-
-
-
-
 ## **Key verses**
 
 **Ecclesiastes 1:2**
