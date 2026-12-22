@@ -86,3 +86,112 @@ Although it draws extensively from Scripture, it introduces prophetic details th
 
 Its primary value is in understanding how early medieval Christians interpreted biblical end-times prophecy in light of contemporary historical events.
 
+---
+
+The _Apocalypse of Pseudo-Methodius_ was originally written in **Syriac**, not Greek or Latin. The Greek, Latin, and other versions are translations and subsequent revisions of the original Syriac work.
+
+It is not a collection of separate books written in different languages. Rather, it is a single literary work that developed into several textual traditions as it circulated throughout the Christian world.
+
+## **1. Textual traditions**
+
+|Version|Approximate date|Source language|
+|---|---|---|
+|Syriac|AD 690–692|Original composition|
+|Greek|Late 7th–early 8th century|Syriac|
+|Latin|Early 8th century|Greek|
+|Armenian|Early medieval period|Greek|
+|Coptic|Early medieval period|Greek|
+|Old Church Slavonic|Medieval period|Greek|
+|German|Later period|Latin tradition|
+|Middle English|Later medieval period|Latin tradition|
+|French|Later period|Western textual tradition|
+
+The Latin translation is attributed to a monk named Petrus Monachus. One surviving Latin manuscript dates to AD 727.
+
+almuslih.org+2
+
+## **2. Transmission of the original text**
+
+Simplified textual transmission of the Apocalypse of Pseudo-Methodius.
+
+## **3. How the modern printed book is comprised**
+
+[Apocalypse Of Pseudo Methodius An Alexandrian World Chronicle 14 Dumbarton | Desertcart INDIA](https://images.openai.com/static-rsc-4/cuwSKWQcvEcbAVJFMknGYjrGn2df3qreAOxzvS49cVEh6YXyr2aN7vgp_Y16WBOrI0e4Jfv1GKsshslh8UYKv_zyWczaBNr8AdI1ObmbNfki57dnRW2dbw2NZYgPZtgFh6Iu0kqKYeHoqX09cZd4C_Dbh4vtOTVOPVWLxhhe7kk?purpose=inline)
+
+**Apocalypse of Pseudo-Methodius. An Alexandrian World Chronicle**
+
+Edited and translated by Benjamin Garstad
+
+Publisher: Harvard University Press
+
+Published: 2012
+
+ISBN: 9780674053076
+
+I suspect this is the edition you are referring to because it explicitly contains separate Greek and Latin sections.
+
+Its table of contents is organized as follows:
+
+|Section|Contents|
+|---|---|
+|Introduction|Historical background and textual origins|
+|Apocalypse — Greek|Greek text with facing English translation|
+|Apocalypse — Latin|Latin text with facing English translation|
+|An Alexandrian World Chronicle — Book 1|Ancient history and chronology|
+|An Alexandrian World Chronicle — Book 2|Continuation of the historical chronicle|
+|Note on the Texts|Explanation of textual sources|
+|Notes to the Texts|Manuscript and textual variations|
+|Notes to the Translations|Commentary and translation explanations|
+|Bibliography|Scholarly references|
+|Index|Names and subjects|
+
+Dumbarton Oaks Medieval Library+1
+
+**The Greek and Latin sections essentially tell the same story twice.** Each has its own English translation so that readers can compare the two textual traditions.
+
+The _Alexandrian World Chronicle_, however, is an entirely separate ancient work included in the same published volume.
+
+## **4. Structure of the Apocalypse itself**
+
+The Apocalypse is conventionally divided into 14 chapters, which can be grouped into two major sections.
+
+De Gruyter Brill
+
+|Chapters|Classification|Subject|
+|---|---|---|
+|1–2|Historical|Adam, early humanity and Noah's flood|
+|3–5|Historical|Descendants of Noah, kingdoms and Ishmaelites|
+|6–10|Historical|Ancient kingdoms, Alexander the Great and Roman imperial history|
+|11–13|Prophetic|Ishmaelite domination, Christian suffering and the Last Roman Emperor|
+|14|Prophetic|Final events, Antichrist and Second Coming of Christ|
+
+The author also organizes world history around **seven millennia**, corresponding symbolically to the seven days of creation.
+
+## **5. Are the Syriac, Greek and Latin versions identical?**
+
+No. Although they share the same fundamental narrative, there are textual differences.
+
+|Version|Characteristics|
+|---|---|
+|Syriac|Closest textual tradition to the original author's composition|
+|Greek|Translation containing adaptations and textual revisions|
+|Latin|Translation of the Greek version, with further variations|
+
+Scholars use the term **recension** to describe a distinct edited or revised form of an ancient text. Multiple recensions of Pseudo-Methodius survive, including within the Syriac and Greek traditions themselves.
+
+## **6. Which version should you read?**
+
+If your objective is to understand what Pseudo-Methodius originally wrote, I recommend starting with an English translation directly from the Syriac.
+
+|Publication|Textual source|
+|---|---|
+|_When Christians First Met Muslims_ — Michael Philip Penn (2015)|Syriac|
+|_The Seventh Century in the West-Syrian Chronicles_ — Andrew Palmer (1993)|Syriac, selected material|
+|_Apocalypse of Pseudo-Methodius_ — Benjamin Garstad (2012)|Greek and Latin|
+|_Die syrische Apokalypse des Pseudo-Methodius_ — Gerrit J. Reinink (1993)|Critical Syriac edition and German translation|
+
+The important distinction is that **Garstad's 2012 edition does not contain the original Syriac text**. It presents the Greek and Latin textual traditions, whereas Penn's translation provides more direct access to the original Syriac tradition.
+
+---
+
+[Pseudo-Methodius, the Olivet Discourse, and the Projection of End-Times Anxieties](https://theopolisinstitute.com/from-historical-consolation-to-timeless-mirror/#_ftn1)
