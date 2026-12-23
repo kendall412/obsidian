@@ -1,6 +1,6 @@
 ### Ecclesiastes 1 — Summary (AKJV)
 
-Ecclesiastes 1 introduces the central theme of the book: the vanity and temporary nature of earthly life, human labor, knowledge, and worldly pursuits.
+*Ecclesiastes 1 introduces the central theme of the book: the vanity and temporary nature of earthly life, human labor, knowledge, and worldly pursuits.*
 
 #### 1. The vanity of life (Verses 1–3)
 
