@@ -6,7 +6,7 @@
       {
         "id": "ad75682fa54ac7b4",
         "type": "tabs",
-        "dimension": 53.16336166194523,
+        "dimension": 33.050047214353164,
         "children": [
           {
             "id": "45c720fb8a1de14d",
@@ -27,7 +27,7 @@
       {
         "id": "76b4ded3455089d6",
         "type": "tabs",
-        "dimension": 46.83663833805477,
+        "dimension": 66.94995278564684,
         "children": [
           {
             "id": "261dbf12d35c34a3",
@@ -57,7 +57,8 @@
               "title": "Apocalypse of Pseudo-Methodius"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -235,13 +236,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "d3cca91a4e87df18",
+  "active": "020250f55e42008f",
   "lastOpenFiles": [
+    "Christian/Ecclesiastes/Ecc. 1.md",
     "Christian/Main Outline.md",
     "Christian/Ecclesiastes/General.md",
     "Christian/Solomon's Reign.md",
     "Apocalypse of Pseudo-Methodius.md",
-    "Christian/Ecclesiastes/Ecc. 1.md",
     "Christian/images/divided kingdom.png",
     "Christian/images",
     "race conditions.md",
