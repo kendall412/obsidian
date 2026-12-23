@@ -1,5 +1,3 @@
-### Ecclesiastes 1 — Summary (AKJV)
-
 *Ecclesiastes 1 introduces the central theme of the book: the vanity and temporary nature of earthly life, human labor, knowledge, and worldly pursuits.*
 
 #### 1. The vanity of life (Verses 1–3)
@@ -63,7 +61,7 @@ The Preacher applies his wisdom to understanding everything done under heaven. H
 
 > For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow.
 
-## **Main themes**
+#### Main themes
 
 - **Vanity:** Earthly pursuits are temporary and cannot provide lasting satisfaction.
 - **Human limitations:** Man cannot solve every problem through his own wisdom or effort.
@@ -71,6 +69,6 @@ The Preacher applies his wisdom to understanding everything done under heaven. H
 - **Dissatisfaction:** Human desires are never completely fulfilled through worldly experiences.
 - **Wisdom and sorrow:** Greater knowledge brings greater awareness of life's difficulties.
     
-## **Central message**
+#### Central message
 
 Human labor, worldly accomplishments, and intellectual pursuits cannot provide ultimate meaning or lasting fulfillment in themselves. Ecclesiastes 1 establishes the limitations of life under the sun, laying the foundation for the book's eventual conclusion that man's ultimate purpose is to fear God and keep His commandments (Ecclesiastes 12:13).
